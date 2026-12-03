@@ -4,7 +4,7 @@
     "displayName": "529 Tiles",
     "author": "algernon",
     "os": "Windows",
-    "installedCount": 479499,
+    "installedCount": 479569,
     "translationLink": "https://crowdin.com/project/592-tiles",
     "normalizedLink": "https://crowdin.com/project/592-tiles",
     "otherModsCount": 0
@@ -14,7 +14,7 @@
     "displayName": "Advanced Road Tools",
     "author": "Kemorno",
     "os": "Windows",
-    "installedCount": 42666,
+    "installedCount": 42624,
     "translationLink": "https://crowdin.com/project/advancedroadtools",
     "normalizedLink": "https://crowdin.com/project/advancedroadtools",
     "otherModsCount": 0
@@ -24,9 +24,19 @@
     "displayName": "Asset Menu Tweaks",
     "author": "LucaDevDesign",
     "os": "Windows",
-    "installedCount": 17696,
+    "installedCount": 17645,
     "translationLink": "https://crowdin.com/project/assetmenutweaks-cs2",
     "normalizedLink": "https://crowdin.com/project/assetmenutweaks-cs2",
+    "otherModsCount": 0
+  },
+  {
+    "modId": "142309",
+    "displayName": "Beyond Numbers",
+    "author": "redlabracer",
+    "os": "Windows",
+    "installedCount": 31763,
+    "translationLink": "https://crowdin.com/project/beyond-numbers",
+    "normalizedLink": "https://crowdin.com/project/beyond-numbers",
     "otherModsCount": 0
   },
   {
@@ -44,7 +54,7 @@
     "displayName": "Carto",
     "author": "Taipei Native",
     "os": "Windows",
-    "installedCount": 26435,
+    "installedCount": 26389,
     "translationLink": "https://crowdin.com/project/carto",
     "normalizedLink": "https://crowdin.com/project/carto",
     "otherModsCount": 0
@@ -64,7 +74,7 @@
     "displayName": "Traffic Lights Enhancement Alpha",
     "author": "C2VMTLE",
     "os": "Windows",
-    "installedCount": 168656,
+    "installedCount": 168561,
     "translationLink": "https://crowdin.com/project/Cities2-TrafficLightsEnhancement",
     "normalizedLink": "https://crowdin.com/project/cities2-trafficlightsenhancement",
     "otherModsCount": 3
@@ -74,7 +84,7 @@
     "displayName": "Turkish Localization",
     "author": "Ti4goc",
     "os": "Windows",
-    "installedCount": 1196,
+    "installedCount": 1202,
     "translationLink": "https://crowdin.com/project/community-localizations-csii",
     "normalizedLink": "https://crowdin.com/project/community-localizations-csii",
     "otherModsCount": 18
@@ -84,7 +94,7 @@
     "displayName": "AdvancedSimulationSpeed",
     "author": "zakuro9715",
     "os": "Windows",
-    "installedCount": 35786,
+    "installedCount": 35771,
     "translationLink": "https://crowdin.com/project/cs2-advancedsimulationspeed",
     "normalizedLink": "https://crowdin.com/project/cs2-advancedsimulationspeed",
     "otherModsCount": 0
@@ -94,7 +104,7 @@
     "displayName": "City Stats",
     "author": "kendallroth",
     "os": "Windows",
-    "installedCount": 30948,
+    "installedCount": 30926,
     "translationLink": "https://crowdin.com/project/cs2-city-stats",
     "normalizedLink": "https://crowdin.com/project/cs2-city-stats",
     "otherModsCount": 0
@@ -104,7 +114,7 @@
     "displayName": "Compass",
     "author": "Cgameworld",
     "os": "Windows",
-    "installedCount": 18294,
+    "installedCount": 18285,
     "translationLink": "https://crowdin.com/project/cs2-compass-mod",
     "normalizedLink": "https://crowdin.com/project/cs2-compass-mod",
     "otherModsCount": 0
@@ -114,7 +124,7 @@
     "displayName": "First Person Camera Continued",
     "author": "Cgameworld",
     "os": "Windows",
-    "installedCount": 300434,
+    "installedCount": 300546,
     "translationLink": "https://crowdin.com/project/cs2-first-person-camera-continued",
     "normalizedLink": "https://crowdin.com/project/cs2-first-person-camera-continued",
     "otherModsCount": 0
@@ -124,7 +134,7 @@
     "displayName": "Better Bulldozer",
     "author": "yenyang",
     "os": "Windows",
-    "installedCount": 914967,
+    "installedCount": 915228,
     "translationLink": "https://crowdin.com/project/cs2-mods-better-bulldozer",
     "normalizedLink": "https://crowdin.com/project/cs2-mods-better-bulldozer",
     "otherModsCount": 0
@@ -134,7 +144,7 @@
     "displayName": "SettingsManager",
     "author": "zakuro9715",
     "os": "Windows",
-    "installedCount": 1738,
+    "installedCount": 1739,
     "translationLink": "https://crowdin.com/project/cs2-settingsmanager",
     "normalizedLink": "https://crowdin.com/project/cs2-settingsmanager",
     "otherModsCount": 0
@@ -144,7 +154,7 @@
     "displayName": "Anarchy",
     "author": "yenyang",
     "os": "Windows",
-    "installedCount": 1190121,
+    "installedCount": 1190551,
     "translationLink": "https://crowdin.com/project/csl2-mod-anarchy",
     "normalizedLink": "https://crowdin.com/project/csl2-mod-anarchy",
     "otherModsCount": 0
@@ -154,7 +164,7 @@
     "displayName": "Move It",
     "author": "yenyang",
     "os": "Windows",
-    "installedCount": 1097498,
+    "installedCount": 1097993,
     "translationLink": "https://crowdin.com/project/csl2-mod-move-it",
     "normalizedLink": "https://crowdin.com/project/csl2-mod-move-it",
     "otherModsCount": 0
@@ -164,7 +174,7 @@
     "displayName": "Recolor",
     "author": "yenyang",
     "os": "Windows",
-    "installedCount": 225327,
+    "installedCount": 225286,
     "translationLink": "https://crowdin.com/project/csl2-mod-recolor",
     "normalizedLink": "https://crowdin.com/project/csl2-mod-recolor",
     "otherModsCount": 0
@@ -174,7 +184,7 @@
     "displayName": "Water Features",
     "author": "yenyang",
     "os": "Windows",
-    "installedCount": 492418,
+    "installedCount": 492389,
     "translationLink": "https://crowdin.com/project/csl2-mod-tree-controller",
     "normalizedLink": "https://crowdin.com/project/csl2-mod-tree-controller",
     "otherModsCount": 0
@@ -184,7 +194,7 @@
     "displayName": "Tree Controller",
     "author": "yenyang",
     "os": "Windows",
-    "installedCount": 385404,
+    "installedCount": 385368,
     "translationLink": "https://crowdin.com/project/csl2-mod-water-features",
     "normalizedLink": "https://crowdin.com/project/csl2-mod-water-features",
     "otherModsCount": 0
@@ -194,7 +204,7 @@
     "displayName": "ExtendedRadio",
     "author": "Triton Supreme",
     "os": "Windows",
-    "installedCount": 67761,
+    "installedCount": 67750,
     "translationLink": "https://crowdin.com/project/extendedradio",
     "normalizedLink": "https://crowdin.com/project/extendedradio",
     "otherModsCount": 0
@@ -204,7 +214,7 @@
     "displayName": "ExtraAssetsImporter",
     "author": "Triton Supreme",
     "os": "Windows",
-    "installedCount": 631716,
+    "installedCount": 631718,
     "translationLink": "https://crowdin.com/project/extraassetsimporter",
     "normalizedLink": "https://crowdin.com/project/extraassetsimporter",
     "otherModsCount": 0
@@ -214,7 +224,7 @@
     "displayName": "ExtraDetailingTools",
     "author": "Triton Supreme",
     "os": "Windows",
-    "installedCount": 575640,
+    "installedCount": 575560,
     "translationLink": "https://crowdin.com/project/extradetailingtools",
     "normalizedLink": "https://crowdin.com/project/extradetailingtools",
     "otherModsCount": 0
@@ -224,7 +234,7 @@
     "displayName": "ExtraLandscapingTools",
     "author": "Triton Supreme",
     "os": "Windows",
-    "installedCount": 515634,
+    "installedCount": 515627,
     "translationLink": "https://crowdin.com/project/extralandscapingtools",
     "normalizedLink": "https://crowdin.com/project/extralandscapingtools",
     "otherModsCount": 0
@@ -234,7 +244,7 @@
     "displayName": "ExtraLib",
     "author": "Triton Supreme",
     "os": "Windows",
-    "installedCount": 934290,
+    "installedCount": 934380,
     "translationLink": "https://crowdin.com/project/extralib",
     "normalizedLink": "https://crowdin.com/project/extralib",
     "otherModsCount": 0
@@ -244,7 +254,7 @@
     "displayName": "Find It",
     "author": "TDW",
     "os": "Windows",
-    "installedCount": 818191,
+    "installedCount": 818412,
     "translationLink": "https://crowdin.com/project/find-it-csii",
     "normalizedLink": "https://crowdin.com/project/find-it-csii",
     "otherModsCount": 0
@@ -254,7 +264,7 @@
     "displayName": "Hall of Fame",
     "author": "toverux",
     "os": "Windows",
-    "installedCount": 12430,
+    "installedCount": 12448,
     "translationLink": "https://crowdin.com/project/halloffame-cs2",
     "normalizedLink": "https://crowdin.com/project/halloffame-cs2",
     "otherModsCount": 0
@@ -264,7 +274,7 @@
     "displayName": "Historical Start",
     "author": "algernon",
     "os": "Windows",
-    "installedCount": 35964,
+    "installedCount": 36052,
     "translationLink": "https://crowdin.com/project/historical-start-cs2",
     "normalizedLink": "https://crowdin.com/project/historical-start-cs2",
     "otherModsCount": 0
@@ -274,7 +284,7 @@
     "displayName": "Image Overlay",
     "author": "algernon",
     "os": "Windows",
-    "installedCount": 53138,
+    "installedCount": 53115,
     "translationLink": "https://crowdin.com/project/image-overlay",
     "normalizedLink": "https://crowdin.com/project/image-overlay",
     "otherModsCount": 0
@@ -284,7 +294,7 @@
     "displayName": "InfoLoom",
     "author": "Bruceyboy24804",
     "os": "Windows",
-    "installedCount": 90738,
+    "installedCount": 90711,
     "translationLink": "https://crowdin.com/project/info-loom",
     "normalizedLink": "https://crowdin.com/project/info-loom",
     "otherModsCount": 0
@@ -294,7 +304,7 @@
     "displayName": "LSD Layered Selection Display",
     "author": "0belix",
     "os": "Windows",
-    "installedCount": 1093,
+    "installedCount": 1095,
     "translationLink": "https://crowdin.com/project/layered-selection-display",
     "normalizedLink": "https://crowdin.com/project/layered-selection-display",
     "otherModsCount": 0
@@ -304,7 +314,7 @@
     "displayName": "Advanced Line Tool",
     "author": "algernon",
     "os": "Windows",
-    "installedCount": 567820,
+    "installedCount": 567556,
     "translationLink": "https://crowdin.com/project/line-tool-cs2",
     "normalizedLink": "https://crowdin.com/project/line-tool-cs2",
     "otherModsCount": 0
@@ -314,7 +324,7 @@
     "displayName": "Skyve",
     "author": "TDW",
     "os": "Windows",
-    "installedCount": 384541,
+    "installedCount": 385207,
     "translationLink": "https://crowdin.com/project/load-order-mod-2",
     "normalizedLink": "https://crowdin.com/project/load-order-mod-2",
     "otherModsCount": 1
@@ -324,7 +334,7 @@
     "displayName": "Network Tools [Early Access]",
     "author": "LucaDevDesign",
     "os": "Windows",
-    "installedCount": 159734,
+    "installedCount": 160051,
     "translationLink": "https://crowdin.com/project/networktools-cs2",
     "normalizedLink": "https://crowdin.com/project/networktools-cs2",
     "otherModsCount": 0
@@ -334,7 +344,7 @@
     "displayName": "Node Controller",
     "author": "Bruceyboy24804",
     "os": "Windows",
-    "installedCount": 153542,
+    "installedCount": 153069,
     "translationLink": "https://crowdin.com/project/node-controller-cs2",
     "normalizedLink": "https://crowdin.com/project/node-controller-cs2",
     "otherModsCount": 0
@@ -344,7 +354,7 @@
     "displayName": "Platter [Beta]",
     "author": "LucaDevDesign",
     "os": "Windows",
-    "installedCount": 153626,
+    "installedCount": 153574,
     "translationLink": "https://crowdin.com/project/platter-cs2",
     "normalizedLink": "https://crowdin.com/project/platter-cs2",
     "otherModsCount": 0
@@ -354,7 +364,7 @@
     "displayName": "Plop the Growables",
     "author": "algernon",
     "os": "Windows",
-    "installedCount": 487207,
+    "installedCount": 487424,
     "translationLink": "https://crowdin.com/project/plop-the-growables",
     "normalizedLink": "https://crowdin.com/project/plop-the-growables",
     "otherModsCount": 0
@@ -364,7 +374,7 @@
     "displayName": "Road Builder [BETA]",
     "author": "TDW",
     "os": "Windows",
-    "installedCount": 673062,
+    "installedCount": 673092,
     "translationLink": "https://crowdin.com/project/road-builder-cs-ii",
     "normalizedLink": "https://crowdin.com/project/road-builder-cs-ii",
     "otherModsCount": 0
@@ -374,7 +384,7 @@
     "displayName": "Road Rule",
     "author": "星启StarsSail",
     "os": "Windows",
-    "installedCount": 3254,
+    "installedCount": 3259,
     "translationLink": "https://crowdin.com/project/roadrule",
     "normalizedLink": "https://crowdin.com/project/roadrule",
     "otherModsCount": 1
@@ -384,7 +394,7 @@
     "displayName": "Asset UI Manager",
     "author": "StarQ",
     "os": "Windows",
-    "installedCount": 90369,
+    "installedCount": 90318,
     "translationLink": "https://crowdin.com/project/starq-cities2",
     "normalizedLink": "https://crowdin.com/project/starq-cities2",
     "otherModsCount": 9
@@ -394,7 +404,7 @@
     "displayName": "Traffic",
     "author": "krzychu124",
     "os": "Windows",
-    "installedCount": 1126452,
+    "installedCount": 1126783,
     "translationLink": "https://crowdin.com/project/traffic-cs2",
     "normalizedLink": "https://crowdin.com/project/traffic-cs2",
     "otherModsCount": 0
@@ -404,17 +414,27 @@
     "displayName": "Traffic Light Manager",
     "author": "星启StarsSail",
     "os": "Windows",
-    "installedCount": 22301,
+    "installedCount": 22304,
     "translationLink": "https://crowdin.com/project/trafficlightmanager",
     "normalizedLink": "https://crowdin.com/project/trafficlightmanager",
     "otherModsCount": 1
+  },
+  {
+    "modId": "127928",
+    "displayName": "Universal Zoning System (UZS)",
+    "author": "redlabracer",
+    "os": "Windows",
+    "installedCount": 919,
+    "translationLink": "https://crowdin.com/project/universal-zoning-system",
+    "normalizedLink": "https://crowdin.com/project/universal-zoning-system",
+    "otherModsCount": 0
   },
   {
     "modId": "101251",
     "displayName": "Zoning By-Law Builder [Beta]",
     "author": "Trejak",
     "os": "Windows",
-    "installedCount": 3926,
+    "installedCount": 3923,
     "translationLink": "https://crowdin.com/project/zoning-by-law-builder-cs2",
     "normalizedLink": "https://crowdin.com/project/zoning-by-law-builder-cs2",
     "otherModsCount": 0
